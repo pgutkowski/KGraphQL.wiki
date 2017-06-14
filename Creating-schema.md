@@ -1,6 +1,6 @@
 `SchemaBuilder` exposes ability to create schema and configure it. Its methods accept closures to configure contained DSL items.
 
-#Operations
+# Operations
 
 ## query { }
 `query` allows to create resolver for query operation. it supports fields:
