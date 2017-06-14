@@ -19,19 +19,22 @@ Selection set is automatically created based on resolver return type. By default
 Subscription is not supported yet.
 
 ## query { }
-`query` allows to create resolver for query operation. it supports fields:
+`query` allows to create resolver for query operation.
 
 *Example*
 ``` kotlin
+data class Hero(val name : String, val age : Int)
+```
+```kotlin
 query("hero"){
     description = "returns formatted name of R2-D2"
-    resolver { -> "R2-D2" } 
+    resolver { -> Hero("R2-D2", 40) } 
 }
 ```
-This example adds query with name `hero`, which returns string: `R2-D2`
+This example adds query with name `hero`, which returns new instance of R2-D2 Hero. It can be queried with selection set for name or age, example query: `{hero{name, age}}`
 
 ## mutation { }
-`mutation` allows to create resolver for mutation operation. it supports fields:
+`mutation` allows to create resolver for mutation operation.
 
 *Example*
 ``` kotlin
