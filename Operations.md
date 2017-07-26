@@ -44,3 +44,6 @@ mutation("createHero"){
 }
 ```
 This example adds mutation with name `createHero`, which returns passed name.
+
+## subscription { }
+`subscription` operations are not supported yet.
