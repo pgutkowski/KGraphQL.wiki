@@ -1,7 +1,7 @@
 Extension properties allow schema creator to easily attach additional field to any type. It is separately evaluated after main entity is resolved.
 
 ## property {  }
-`property` method accepts [resolver](https://github.com/pgutkowski/KGraphQL/wiki/Resolver).
+`property` method accepts [resolver](https://github.com/pgutkowski/KGraphQL/wiki/Resolver) and can be subject of [deprecation](https://github.com/pgutkowski/KGraphQL/wiki/Deprecation).
 
 _Example_
 ```kotlin
