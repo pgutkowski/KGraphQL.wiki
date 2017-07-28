@@ -1,4 +1,4 @@
-GraphQL Objects and Interfaces represent a list of named fields, each of which yield a value of a specific type. KGraphQL inspects defined operations to create type system, but schema creator is able to explicitly declare and customize types.
+GraphQL Objects and Interfaces represent a list of named fields, each of which yield a value of a specific type. KGraphQL inspects defined operations to create type system, but schema creator is able to explicitly declare and customize types. Besides, only member properties are inspected.
 
 ## type { }
 
@@ -51,7 +51,7 @@ KGraphQL.schema {
 
 ### property {  }
 
-See Extension Properties(TBD
+See [Extension Properties](https://github.com/pgutkowski/KGraphQL/wiki/Extension-Properties)
 
 ### property(KProperty1\<T, R\>) { }
 
