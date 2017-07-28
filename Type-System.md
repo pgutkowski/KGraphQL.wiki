@@ -1,7 +1,7 @@
 Type System is a fundament of GraphQL schema. It is based on Kotlin type system and type definitions provided via DSL.
 
 ## Type System creation
-KGraphQL is able to introspect operations return types and partially infer schema type system, so client code does not have to explicitly declare every Object type (but it may if needed). Unions, Enums and Scalars require explicit definition in Schema DSL. Inferred classes are interpreted as GraphQL Object or Interface type.
+KGraphQL is able to inspect operations and partially infer schema type system, so schema creator does not have to explicitly declare every type (but it may if needed). Unions, Enums and Scalars require explicit definition in Schema DSL. Inferred classes are interpreted as GraphQL Object or Interface type.
 
 ### Object or Interface?
 KGraphQL maps found types (implicit and explicit) to GraphQL simple inheritance model, where every type with fields is either Object or Interface. Rules are following:
