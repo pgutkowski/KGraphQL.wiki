@@ -2,7 +2,7 @@ GraphQL Objects and Interfaces represent a list of named fields, each of which y
 
 ## type { }
 
-`type` method is entry point to Type DSL.
+`type` method is entry point to Type DSL. See [Extension Properties](https://github.com/pgutkowski/KGraphQL/wiki/Extension-Properties), [Kotlin Properties](https://github.com/pgutkowski/KGraphQL/wiki/Kotlin-Properties), [Union Properties](https://github.com/pgutkowski/KGraphQL/wiki/Union-Properties).
 
 _Example_
 ```kotlin
@@ -48,15 +48,3 @@ KGraphQL.schema {
    }
 }
 ```
-
-### property {  }
-
-See [Extension Properties](https://github.com/pgutkowski/KGraphQL/wiki/Extension-Properties)
-
-### property(KProperty1\<T, R\>) { }
-
-See [Kotlin Properties](https://github.com/pgutkowski/KGraphQL/wiki/Kotlin-Properties)
-
-### unionProperty
-
-See Union Properties(TBD)
