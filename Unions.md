@@ -1,6 +1,6 @@
 GraphQL Unions represent an object that could be one of a list of GraphQL Object types, but provides for no guaranteed fields between those types. 
 
-## union { }
+## unionType { }
 union allows to define possible types of union. Union members have to be object types (Object or Interface). It returns reference to created union type, which is required to define properties with union return type.
 
 _Example_
