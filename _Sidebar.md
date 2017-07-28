@@ -9,6 +9,7 @@
       * [Unions](https://github.com/pgutkowski/KGraphQL/wiki/Unions)
       * [Input Objects](https://github.com/pgutkowski/KGraphQL/wiki/Input-Objects)
       * [Objects and Interfaces](https://github.com/pgutkowski/KGraphQL/wiki/Objects-and-Interfaces)
+          * [Extension Properties](https://github.com/pgutkowski/KGraphQL/wiki/Extension-Properties)
   * [Deprecation](https://github.com/pgutkowski/KGraphQL/wiki/Deprecation)
   * [Configuration](https://github.com/pgutkowski/KGraphQL/wiki/Configuration)
   * [Resolver](https://github.com/pgutkowski/KGraphQL/wiki/Resolver)
