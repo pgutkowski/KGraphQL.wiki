@@ -11,3 +11,4 @@
       * [Objects and Interfaces](https://github.com/pgutkowski/KGraphQL/wiki/Objects-and-Interfaces)
   * [Deprecation](https://github.com/pgutkowski/KGraphQL/wiki/Deprecation)
   * [Configuration](https://github.com/pgutkowski/KGraphQL/wiki/Configuration)
+  * [Resolver](https://github.com/pgutkowski/KGraphQL/wiki/Resolver)
