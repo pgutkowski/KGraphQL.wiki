@@ -55,7 +55,7 @@ See [Extension Properties](https://github.com/pgutkowski/KGraphQL/wiki/Extension
 
 ### property(KProperty1\<T, R\>) { }
 
-See Kotlin Properties(TBD)
+See [Kotlin Properties](https://github.com/pgutkowski/KGraphQL/wiki/Kotlin-Properties)
 
 ### unionProperty
 
