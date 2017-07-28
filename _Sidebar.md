@@ -7,3 +7,4 @@
       * [Scalars](https://github.com/pgutkowski/KGraphQL/wiki/Scalars)
       * [Enums](https://github.com/pgutkowski/KGraphQL/wiki/Enums)
   * [Deprecation](https://github.com/pgutkowski/KGraphQL/wiki/Deprecation)
+  * [Configuration](https://github.com/pgutkowski/KGraphQL/wiki/Configuration)
