@@ -21,3 +21,4 @@ val schema = KGraphQL.schema {
     }
 }
 ```
+Enum values can be [deprecated](https://github.com/pgutkowski/KGraphQL/wiki/Deprecation).
