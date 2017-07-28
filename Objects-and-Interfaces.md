@@ -30,9 +30,24 @@ KGraphQL.schema {
 }
 ```
 
-### transformation {}
+### transformation(KProperty1\<T, R\>) {}
 
-See Transformations(TBD)
+`transformation` method allows schema creator to attach data transformation on any kotlin property of type. Like operations, `transformation` has property `resolver` which is used to declare data transformation.
+
+_Example_ 
+```kotlin
+data class Person(val name: String, val age: Int)
+
+KGraphQL.schema {
+    type<Person>{
+       transformation(Person::age) {
+            //inMonths is nullable, so client can fetch age property without passing any value to this argument
+            //if(null == true) evaluates to false, if(null) is invalid kotlin code
+            age: Int , inMonths : Boolean? -> if(inMonths == true) age * 12 else age
+        }
+   }
+}
+```
 
 ### property {  }
 
