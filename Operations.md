@@ -11,7 +11,7 @@ In KGraphQL, operation is declared in `SchemaBuilder` block. Every operation has
 | name | description  |
 | ---- | -----------  |
 | name | name of operation |
-| resolver | function executed to resolve operation result | 
+| resolver | [Resolver](https://github.com/pgutkowski/KGraphQL/wiki/Resolver) | 
 
 Selection set is automatically created based on resolver return type. By default, selection set for specific class contains all its member properties (without extension properties), but it can be customized (TBD Type wiki page). 
 Operations can be [deprecated](https://github.com/pgutkowski/KGraphQL/wiki/Deprecation)
