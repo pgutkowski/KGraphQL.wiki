@@ -6,4 +6,4 @@
   * [Type System](https://github.com/pgutkowski/KGraphQL/wiki/Type-System)
       * [Scalars](https://github.com/pgutkowski/KGraphQL/wiki/Scalars)
       * [Enums](https://github.com/pgutkowski/KGraphQL/wiki/Enums)
-    
+  * [Deprecation](https://github.com/pgutkowski/KGraphQL/wiki/Deprecation)
